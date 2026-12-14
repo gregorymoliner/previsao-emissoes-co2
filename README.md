@@ -11,8 +11,7 @@ Este projeto busca estimar as emissões de CO₂ de veículos no Canadá. A aná
 
 Este estudo demonstra a aplicação de técnicas de análise exploratória de dados (EDA) e interpretação de dados de negócio, simulando um cenário real.
 
-O dataset utilizado neste projeto não é versionado no repositório. Ele pode ser obtido em: [Base de Dados]([governo
-canadense](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64)).
+O dataset utilizado neste projeto não é versionado no repositório. Ele pode ser obtido em: [Base de Dados](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64).
 
 Detalhes sobre as terminologias estão disponíveis: [Aqui](https://natural-resources.canada.ca/energy-efficiency/transportation-alternative-fuels/personal-vehicles/choosing-right-vehicle/buying-electric-vehicle/understanding-the-tables/21383) e resumidos a seguir.
 
@@ -31,11 +30,13 @@ O repositório está estruturado da seguinte forma:
 
 * Na pasta `dados` estão os dados utilizados no projeto. 
 * Na pasta `modelos` estão os modelos gerados durante o projeto.
-* Na pasta `notebooks` estão os notebooks com o desenvolvimento do projeto. Em detalhes, temos:
+* Na pasta `notebooks` estão os notebooks com o desenvolvimento do projeto.
+* Na pasta `referencias` esta o dicionário com todas as informações da base de dados. 
+  
      -  [Describe](notebooks/01-gm-bases.ipynb) - Descrição da base, verificando as informações das colunas, valores nulos e entre outros procedimentos. 
      -  [EDA](notebooks/02-gm-bases.ipynb) - Análise exploratória dos dados.
      -  [Modelos](notebooks/03-gm-modelos_parte_01.ipynb) - Modelo utilizando no estudo. 
-     -  [Dicionário de Dados]() - Informações sobre a base de dados. 
+     -  [Referências](referencias/01_dicionario_de_dados.md) - Dicionário de dados.
 
 ## Detalhes do dataset utilizado e resumo dos resultados
 
@@ -61,11 +62,11 @@ Os conjuntos de dados fornecem classificações de consumo de combustível espec
 
 A análise histórica e as previsões de emissões de CO₂ estão disponíveis em uma visualização interativa desenvolvido com Streamlit.
 
-[Acessar a visualização](https://SEU-APP.streamlit.app)
+[Acessar a visualização](https://previsao-co2-veiculos.streamlit.app/)
 
-![pairplot](imagens/regressao.png)
+![Pairplot](relatorios/imagens/regressao.png)
 
-![boxplot](imagens/grafico1.png)
+![Boxplot](relatorios/imagens/grafico1.png)
 
 ## Como reproduzir o projeto
 
