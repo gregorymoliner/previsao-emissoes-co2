@@ -35,7 +35,7 @@ O repositório está estruturado da seguinte forma:
   
      -  [Describe](notebooks/01-gm-bases.ipynb) - Descrição da base, verificando as informações das colunas, valores nulos e entre outros procedimentos. 
      -  [EDA](notebooks/02-gm-bases.ipynb) - Análise exploratória dos dados.
-     -  [Modelos](notebooks/03-gm-modelos_parte_01.ipynb) - Modelo utilizando no estudo. 
+     -  [Modelos](notebooks/03-gm-modelos_parte_01.ipynb) - Modelo utilizado no estudo. 
      -  [Referências](referencias/01_dicionario_de_dados.md) - Dicionário de dados.
 
 ## Detalhes do dataset utilizado e resumo dos resultados
